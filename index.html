@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Raja Dimsum Padang | Rajanya Dimsum Streetfood Kota Padang</title>
+  <meta name="description" content="Raja Dimsum Padang, rajanya dimsum streetfood Kota Padang. Dimsum mentai, keju, beef, dan bolognese mulai Rp15.000. Buka setiap hari 16.00 - 23.00.">
+  <meta name="theme-color" content="#7a201c">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="beranda">
+
+  <!-- ============ HEADER + NAV ============ -->
+  <header class="topbar">
+    <a class="brand" href="#beranda" data-go="beranda" aria-label="Raja Dimsum Padang, ke beranda">
+      <img src="assets/logo.png" alt="" width="44" height="44">
+      <span>Raja Dimsum</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigasi utama">
+      <a href="#beranda" data-go="beranda" aria-current="page">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg>
+        <span>Beranda</span>
+      </a>
+      <a href="#menu" data-go="menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16a8 8 0 0 1-16 0Z"/><path d="M9 4c-1 1.5 1 2.5 0 4M15 4c-1 1.5 1 2.5 0 4"/></svg>
+        <span>Menu</span>
+      </a>
+      <a href="#tentang" data-go="tentang">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5"/><circle cx="12" cy="7.9" r=".6" fill="currentColor"/></svg>
+        <span>Tentang</span>
+      </a>
+      <a href="#testimoni" data-go="testimoni">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-8l-4.5 3.5V16H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z"/></svg>
+        <span>Testimoni</span>
+      </a>
+      <a href="#kontak" data-go="kontak">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.4"/></svg>
+        <span>Kontak</span>
+      </a>
+    </nav>
+
+    <a class="btn btn-gold btn-sm topbar-cta" data-wa href="#" target="_blank" rel="noopener">Order Here</a>
+  </header>
+
+  <!-- ============ HALAMAN ============ -->
+  <main class="stage" id="stage">
+
+    <!-- 1. BERANDA -->
+    <section class="page theme-dark active" id="beranda" data-title="Beranda" aria-label="Beranda">
+      <div class="wrap hero">
+        <div class="hero-visual" data-in style="--i:1">
+          <div class="orbit" id="orbit">
+            <svg class="blob" viewBox="-100 -100 200 200" aria-hidden="true"><path d="M60,-48C74,-30,80,-5,72,20C64,45,40,66,12,72C-16,78,-48,66,-62,42C-76,18,-68,-18,-50,-42C-32,-66,46,-66,60,-48Z"/></svg>
+            <svg class="ring" viewBox="0 0 200 200" aria-hidden="true">
+              <defs><path id="ringPath" d="M100,100 m-90,0 a90,90 0 1,1 180,0 a90,90 0 1,1 -180,0"/></defs>
+              <text><textPath href="#ringPath" startOffset="0">RAJA DIMSUM PADANG &#10022; RAJANYA DIMSUM STREETFOOD &#10022; </textPath></text>
+            </svg>
+            <div class="plate" id="heroArch" role="button" tabindex="0" aria-label="Ganti foto menu"></div>
+            <img class="sticker" src="assets/logo.png" alt="Logo Raja Dimsum Padang" width="96" height="96">
+            <div class="badge" aria-hidden="true"><span>Mulai</span><b>Rp15K</b></div>
+          </div>
+          <div class="hero-thumbs" id="heroThumbs" role="group" aria-label="Pilih menu unggulan"></div>
+          <div class="hero-caption" aria-live="polite"><span id="heroName"></span><b id="heroPrice"></b></div>
+        </div>
+
+        <div class="hero-text">
+          <p class="status" data-in style="--i:0"><span class="dot"></span><span data-status>Buka setiap hari, 16.00 - 23.00</span></p>
+          <h1 tabindex="-1" data-in style="--i:1">Raja Dimsum<br>Padang</h1>
+          <p class="tagline" data-in style="--i:2">&ldquo;Rajanya Dimsum Streetfood Kota Padang&rdquo;</p>
+          <p class="lead" data-in style="--i:3">Dimsum dengan saus mentai, keju, beef, sampai bolognese. Hangat, praktis, dan siap dibawa pulang.</p>
+          <div class="cta-row" data-in style="--i:3">
+            <a class="btn btn-gold btn-lg" data-wa href="#" target="_blank" rel="noopener">Order Here</a>
+            <a class="btn btn-ghost btn-lg" href="#menu" data-go="menu">Lihat menu</a>
+          </div>
+          <ul class="hero-stats" data-in style="--i:4">
+            <li><b>8</b><span>Varian</span></li>
+            <li><b>4</b><span>Lokasi</span></li>
+            <li><b>Rp15rb</b><span>Mulai dari</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="mq-track">
+          <span>Mentai &#10022; Cheese &#10022; Mentai Beef &#10022; Smokedbeef &#10022; Bolognese &#10022; Mentai Lava &#10022; Double Cheese &#10022; Cheese Parut &#10022; </span>
+          <span>Mentai &#10022; Cheese &#10022; Mentai Beef &#10022; Smokedbeef &#10022; Bolognese &#10022; Mentai Lava &#10022; Double Cheese &#10022; Cheese Parut &#10022; </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. MENU -->
+    <section class="page theme-light" id="menu" data-title="Menu" aria-label="Menu dan harga">
+      <div class="wrap menu">
+        <header class="menu-head" data-in style="--i:0">
+          <div class="menu-title">
+            <h2 tabindex="-1">Menu &amp; Harga</h2>
+            <p>Mau jajan dimsum apa hari ini?</p>
+          </div>
+          <label class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+            <input id="menuSearch" type="search" placeholder="Cari dimsum favoritmu" aria-label="Cari menu" autocomplete="off">
+          </label>
+          <div class="pills hscroll" id="menuPills" role="group" aria-label="Kategori menu"></div>
+        </header>
+
+        <div class="menu-list" id="menuList" data-in style="--i:1">
+          <div class="mgrid" id="menuGrid"></div>
+          <p class="empty" id="menuEmpty" hidden>Menu tidak ditemukan. Coba kata kunci lain.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. TENTANG -->
+    <section class="page theme-dark" id="tentang" data-title="Tentang" aria-label="Tentang usaha">
+      <div class="wrap about">
+        <figure class="about-photo" data-in style="--i:1">
+          <img src="assets/img/toko.jpg" alt="Gerai Raja Dimsum dengan lampu menyala di sore hari" loading="lazy">
+        </figure>
+
+        <div class="about-text">
+          <h2 tabindex="-1" data-in style="--i:0">Tentang kami</h2>
+
+          <div class="seg" role="tablist" aria-label="Pilih topik" data-in style="--i:2">
+            <button type="button" role="tab" id="tab-profil" aria-selected="true" aria-controls="panel-profil">Profil</button>
+            <button type="button" role="tab" id="tab-cerita" aria-selected="false" aria-controls="panel-cerita">Cerita kami</button>
+          </div>
+
+          <div class="panels" data-in style="--i:3">
+            <div role="tabpanel" id="panel-profil" aria-labelledby="tab-profil">
+              <h3>Raja Dimsum Padang &ndash; Lezatnya Dimsum, Nikmatnya Kebersamaan!</h3>
+              <p>Raja Dimsum Padang merupakan usaha kuliner street food yang menghadirkan aneka pilihan dimsum dengan cita rasa lezat, harga terjangkau, dan variasi topping yang menggugah selera. Berlokasi di beberapa titik strategis Kota Padang, kami hadir untuk menjadi pilihan jajanan favorit bagi siapa saja yang ingin menikmati dimsum dengan cara yang praktis dan menyenangkan.</p>
+              <p>Kami menawarkan berbagai varian menu, mulai dari Dimsum Mentai, Mentai Lava, Cheese, Double Cheese, Mentai Beef, Smoked Beef, hingga Bolognese. Setiap varian memiliki perpaduan rasa dan topping yang berbeda, sehingga pelanggan dapat memilih sesuai selera.</p>
+              <p>Dengan penyajian menggunakan tray praktis serta pilihan saus dan topping yang melimpah, Raja Dimsum Padang berkomitmen menghadirkan pengalaman menikmati dimsum yang tidak hanya mengenyangkan, tetapi juga memberikan kepuasan di setiap gigitan.</p>
+            </div>
+            <div role="tabpanel" id="panel-cerita" aria-labelledby="tab-cerita" hidden>
+              <h3>Berawal dari Ide Sederhana, Tumbuh Menjadi Favorit Banyak Orang.</h3>
+              <p>Raja Dimsum Padang lahir dari sebuah ide sederhana, yaitu menghadirkan dimsum yang lezat, menarik, dan bisa dinikmati oleh semua kalangan tanpa harus mengeluarkan biaya yang mahal. Kami percaya bahwa menikmati makanan enak tidak harus selalu di tempat mewah atau dengan harga yang tinggi. Bahkan, jajanan sederhana di pinggir jalan pun bisa memberikan pengalaman kuliner yang menyenangkan.</p>
+              <p>Berangkat dari semangat tersebut, Raja Dimsum mulai menghadirkan berbagai pilihan dimsum dengan kreasi saus dan topping yang beragam. Kami terus mengembangkan menu agar pelanggan memiliki lebih banyak pilihan rasa, mulai dari perpaduan gurihnya keju, creamy-nya saus mentai, hingga cita rasa khas bolognese dan smoked beef.</p>
+              <p>Seiring berjalannya waktu, Raja Dimsum terus berkembang dan memperluas jangkauan penjualannya ke beberapa lokasi di Kota Padang. Kini, pelanggan dapat menemukan Raja Dimsum di GOR H. Agus Salim, Pasar Baru Unand, Lubuk Lintah, dan Sutomo Marapalam.</p>
+              <p>Bagi kami, Raja Dimsum bukan sekadar tempat membeli jajanan, tetapi juga tentang menghadirkan rasa, kebersamaan, dan pengalaman sederhana yang menyenangkan. Kami akan terus berusaha memberikan kualitas rasa dan pelayanan terbaik agar setiap pelanggan selalu memiliki alasan untuk kembali.</p>
+              <p class="final">Raja Dimsum Padang, satu gigitan penuh kenikmatan!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TESTIMONI -->
+    <section class="page theme-gold" id="testimoni" data-title="Testimoni" aria-label="Testimoni pelanggan">
+      <div class="wrap testi">
+        <div class="testi-head">
+          <h2 tabindex="-1" data-in style="--i:0">Kata pelanggan</h2>
+          <p data-in style="--i:1">Ulasan dari mereka yang sudah mampir. Geser kartunya untuk membaca yang lain.</p>
+        </div>
+
+        <div class="deck-wrap" data-in style="--i:2">
+          <svg class="deck-blob" viewBox="-100 -100 200 200" aria-hidden="true"><path d="M60,-48C74,-30,80,-5,72,20C64,45,40,66,12,72C-16,78,-48,66,-62,42C-76,18,-68,-18,-50,-42C-32,-66,46,-66,60,-48Z"/></svg>
+          <div class="deck swipe-local" id="deck" tabindex="0" aria-roledescription="carousel" aria-label="Ulasan pelanggan" aria-live="polite"></div>
+        </div>
+
+        <div class="car-ctrl" data-in style="--i:3">
+          <button class="round" id="testiPrev" type="button" aria-label="Ulasan sebelumnya"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 6-6 6 6 6"/></svg></button>
+          <span class="deck-count" id="deckCount" aria-hidden="true">1 / 6</span>
+          <button class="round" id="testiNext" type="button" aria-label="Ulasan berikutnya"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg></button>
+        </div>
+
+        <a class="btn btn-maroon testi-cta" data-wa-review href="#" target="_blank" rel="noopener" data-in style="--i:4">Tulis ulasanmu</a>
+      </div>
+    </section>
+
+    <!-- 5. KONTAK -->
+    <section class="page theme-dark" id="kontak" data-title="Kontak" aria-label="Kontak dan lokasi">
+      <div class="wrap contact">
+        <div class="contact-info">
+          <h2 tabindex="-1" data-in style="--i:0">Kontak &amp; lokasi</h2>
+          <p class="status" data-in style="--i:1"><span class="dot"></span><span data-status>Buka setiap hari, 16.00 - 23.00</span></p>
+
+          <div class="contact-grid" data-in style="--i:2">
+            <a class="c-wa" href="#" data-wa target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5 5.8 15A8 8 0 1 1 9 18.3Z"/><path d="M9.2 8.8c.3 2.6 2.6 4.8 5.2 5.2l1-1.2-1.8-1-.8.6a3.4 3.4 0 0 1-1.6-1.6l.6-.8-1-1.8Z"/></svg>
+              <span><small>WhatsApp</small>0878-7250-5735</span>
+            </a>
+            <a href="https://instagram.com/rajadimsum.pdg" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.8" cy="7.2" r=".7" fill="currentColor"/></svg>
+              <span><small>Instagram</small>@rajadimsum.pdg</span>
+            </a>
+            <a href="https://www.tiktok.com/@rajadimsum.pdg" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4v10.2a3.7 3.7 0 1 1-3.7-3.7"/><path d="M14 4c.4 2.4 2 3.9 4.5 4.1"/></svg>
+              <span><small>TikTok</small>@rajadimsum.pdg</span>
+            </a>
+            <div class="c-hours">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+              <span><small>Jam operasional</small>Setiap hari, 16.00 - 23.00</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-card" data-in style="--i:3">
+          <p class="loc-label">Pilih cabang</p>
+          <div class="loc-tabs" id="locTabs" role="group" aria-label="Pilih cabang"></div>
+          <div class="map-frame">
+            <div class="map-ph" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.4"/></svg>
+              <span>Memuat peta</span>
+            </div>
+          </div>
+          <p class="map-name" id="mapName"></p>
+          <div class="map-actions">
+            <a class="btn btn-ghost btn-sm" id="mapLink" href="#" target="_blank" rel="noopener">Buka di Maps</a>
+            <a class="btn btn-gold btn-sm" id="mapRoute" href="#" target="_blank" rel="noopener">Rute ke sini</a>
+          </div>
+        </div>
+      </div>
+      <p class="copyright">&copy; 2026 Raja Dimsum Padang</p>
+    </section>
+
+  </main>
+
+  <!-- ============ DETAIL MENU ============ -->
+  <div class="sheet" id="sheet" aria-hidden="true">
+    <div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="sName">
+      <button class="sheet-back" id="sheetBack" type="button" aria-label="Kembali ke menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 6-6 6 6 6"/></svg></button>
+      <div class="sheet-visual">
+        <svg class="blob" viewBox="-100 -100 200 200" aria-hidden="true"><path d="M60,-48C74,-30,80,-5,72,20C64,45,40,66,12,72C-16,78,-48,66,-62,42C-76,18,-68,-18,-50,-42C-32,-66,46,-66,60,-48Z"/></svg>
+        <img id="sImg" src="" alt="">
+      </div>
+      <div class="sheet-body">
+        <p class="kicker" id="sCat"></p>
+        <h3 id="sName"></h3>
+        <p class="s-price" id="sPrice"></p>
+        <h4>Deskripsi</h4>
+        <p class="s-desc" id="sDesc"></p>
+        <div class="tags" id="sTags"></div>
+        <div class="info3">
+          <div><b>Tray</b><small>Kemasan</small></div>
+          <div><b>Hangat</b><small>Disajikan</small></div>
+          <div><b>16.00-23.00</b><small>Buka</small></div>
+        </div>
+        <a class="slide-order" id="sOrder" href="#" target="_blank" rel="noopener">
+          <span class="handle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 6 6 6-6 6M12 6l6 6-6 6"/></svg></span>
+          <span>Order Here</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ TRANSISI HALAMAN ============ -->
+  <div class="curtain" id="curtain" aria-hidden="true">
+    <img src="assets/logo.png" alt="" width="110" height="110">
+  </div>
+
+  <noscript><p style="position:fixed;inset:auto 0 0 0;background:#f6d45f;color:#4f1210;padding:12px;text-align:center;z-index:99">Aktifkan JavaScript agar website ini tampil lengkap.</p></noscript>
+  <script src="js/script.js"></script>
+</body>
+</html>
